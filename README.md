@@ -1,4 +1,4 @@
-# Chata Alexandra | Mountain chalet in Hřebečná near Abertamy
+# Chata Alexandra | Horská chata v Hřebečné u Abertam
 
 ![Alexandra Abertamy website mockup](/public/images/content/ab-redesign-mockup.png)
 
