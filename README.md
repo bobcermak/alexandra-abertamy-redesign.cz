@@ -1,75 +1,75 @@
-# Chata Alexandra | Horská chata v Hřebečné u Abertam
+# Chata Alexandra | Mountain chalet in Hřebečná near Abertamy
 
-![Mockup webu Alexandra Abertamy](/public/images/content/ab-redesign-mockup.png)
+![Alexandra Abertamy website mockup](/public/images/content/ab-redesign-mockup.png)
 
-> 🌐 Náhled webu - moderní, responzivní, postavené v **Next.js**  
+> 🌐 Website preview - modern, responsive, built with **Next.js**  
 
-[🚀 Otevřít web](/)
+[🚀 Open website](/)
 
-> 🏔️ Redesign webu, vlastní CMS a rezervační systém pro soukromou horskou chatu v Krušných horách - postaveno v **Next.js 16** (App Router) + **TypeScript**.
+> 🏔️ Website redesign, custom CMS and booking system for a private mountain chalet in the Ore Mountains - built with **Next.js 16** (App Router) + **TypeScript**.
 
 ---
 
-## O projektu
+## About the project
 
-Chata Alexandra stojí v Hřebečné u Abertam už od roku **1927**. Není to hotel po pokojích - pronajímá se **celá chata jako jeden celek** (min. 8 dospělých, kapacita až 15 hostů, 5 pokojů). Tenhle projekt nahrazuje původní jednostránkový web bez reálné rezervace za:
+Chata Alexandra has stood in Hřebečná near Abertamy since **1927**. It is not a hotel rented by the room - the **whole chalet is rented as one unit** (min. 8 adults, up to 15 guests, 5 rooms). This project replaces the original one-page website without real booking with:
 
-- 🌐 nový marketingový web (Domů · Ubytování · Rezervace & ceník · Akce & blog · Kontakt),
-- 📅 vlastní **rezervační systém** (request-to-book, kalendář obsazenosti, automatický přepočet ceny, iCal sync s Booking.com),
-- 🛠️ jednoduché **CMS** pro správu rezervací, akcí, blogu a ceníku, chráněné přes Supabase Auth.
+- 🌐 a new marketing website (Home | Accommodation | Booking & prices | Events & blog | Contact),
+- 📅 a custom **booking system** (request-to-book, availability calendar, automatic price calculation, iCal sync with Booking.com),
+- 🛠️ a simple **CMS** for managing bookings, events, the blog and the price list, protected by Supabase Auth.
 
 ---
 
 ## Tech stack
 
-| Vrstva | Technologie |
+| Layer | Technology |
 |---|---|
 | Framework | Next.js 16 (App Router), TypeScript (strict) |
-| Styling | Tailwind CSS v4 (`@theme`, design tokeny), `tailwind-merge` |
-| Animace | GSAP + `@gsap/react`, Lenis (smooth scroll) |
+| Styling | Tailwind CSS v4 (`@theme`, design tokens), `tailwind-merge` |
+| Animations | GSAP + `@gsap/react`, Lenis (smooth scroll) |
 | DB / Auth / Storage | Supabase (Postgres, Auth, Storage) |
-| Kalendář a data | `react-day-picker`, `date-fns` |
-| Ikony | `@phosphor-icons/react` |
-| E-maily | Resend |
+| Calendar and dates | `react-day-picker`, `date-fns` |
+| Icons | `@phosphor-icons/react` |
+| Emails | Resend |
 | Cron (iCal sync) | Supabase scheduled Edge Functions / `pg_cron` |
 
 ---
 
-## Spuštění projektu
+## Running the project
 
 ```bash
 npm install
-npm run dev        # vývojový server (http://localhost:3000)
-npm run build       # produkční build
-npm run start       # spuštění buildu
+npm run dev        # dev server (http://localhost:3000)
+npm run build       # production build
+npm run start       # run the build
 npm run lint        # eslint
 ```
 
 ---
 
-## Struktura
+## Structure
 
 ```
-app/                # routy (App Router)
+app/                # routes (App Router)
 components/
-  buttons/          # sdílené UI komponenty (Button s variantami primary/secondary/tertiary/danger/light)
-  layout/           # Navbar, HeroSection, wrappery (PageWrapper, RevealSection)
-  animations/        # znovupoužitelné animační hooky (useRevealAnimation přes GSAP)
-public/images/      # statická obrazová data
+  buttons/          # shared UI components (Button with primary/secondary/tertiary/danger/light variants)
+  layout/           # Navbar, HeroSection, wrappers (PageWrapper, RevealSection)
+  animations/        # reusable animation hooks (useRevealAnimation with GSAP)
+public/images/      # static images
 ```
 
 ---
 
-## Licence
+## License
 
-Software byl vytvořen na zakázku a je plně ve vlastnictví klientky Alexandry, která má **neomezená práva** k jeho použití, modifikaci a distribuci, včetně komerčního a produkčního provozu.
+The software was custom-built for and is fully owned by the client, Alexandra, who has **unlimited rights** to use, modify and distribute it, including commercial and production use.
 
-Bez výslovného písemného souhlasu klientky není dovoleno tento software dále šířit, kopírovat ani používat třetími stranami.
+Without the client's explicit written consent, this software may not be redistributed, copied or used by third parties.
 
-Podrobnosti naleznete v souboru [LICENSE](LICENSE.txt).
+See the [LICENSE](LICENSE.txt) file for details.
 
 ---
 
-**Autor:** Bob Čermák 🛠️
+**Author:** Bob Čermák 🛠️
 
-> ⚡ Vizuální styl vychází z teplé, "horské lodge" estetiky - dřevo, kůže, jehličí, hodně krémového prostoru a velké přírodní fotky, bez stockových fotek lidí.
+> ⚡ The visual style is based on a warm "mountain lodge" aesthetic - wood, leather, pine needles, lots of cream space and large nature photos, with no stock photos of people.
